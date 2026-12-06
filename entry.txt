@@ -1,0 +1,1 @@
+My codebase gives off 'a 40-line Python script cosplaying as enterprise software, complete with a validation suite for one sentence' energy.
